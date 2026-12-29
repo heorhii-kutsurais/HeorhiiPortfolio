@@ -1,238 +1,554 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Heorhii Kutsurais — Unity Developer & Game Programmer</title>
-  <meta name="description" content="Portfolio of Heorhii Kutsurais — Unity developer with 5+ years of experience shipping mobile and PC games. Featured work includes Snake vs Block, Crazy Tire, Block Hit and more." />
-  <meta name="author" content="Heorhii Kutsurais" />
-  <meta name="theme-color" content="#0b0b0c" />
-  <link rel="canonical" href="https://heorhii-portfolio.vercel.app/" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Heorhii Kutsurais, Senior Unity Developer</title>
+  <meta name="description" content="Portfolio of Heorhii Kutsurais, Senior Unity Developer: 6 years with Unity, 20+ games and 10+ prototypes, including Fableborne, Crazy Tire and Draw &amp; Ride!">
+  <meta name="author" content="Heorhii Kutsurais">
+  <meta name="theme-color" content="#1f4a63">
+  <link rel="canonical" href="https://heorhii-portfolio.vercel.app/">
 
-  <!-- Open Graph -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Heorhii Kutsurais — Unity Developer" />
-  <meta property="og:description" content="Unity developer portfolio: 16 shipped projects, 10 games, 6 prototypes. Mobile · PC · Gameplay · Prototyping." />
-  <meta property="og:image" content="./assets/images/og-image.jpg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Heorhii Kutsurais — Unity Developer Portfolio" />
-  <meta property="og:url" content="https://heorhii-portfolio.vercel.app/" />
-  <meta property="og:locale" content="en_US" />
+  <!-- Link preview in LinkedIn and messengers -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://heorhii-portfolio.vercel.app/">
+  <meta property="og:title" content="Heorhii Kutsurais, Senior Unity Developer">
+  <meta property="og:description" content="6 years with Unity, 20+ games and 10+ prototypes. Three of the games have 1M+ downloads: Crazy Tire, Block Hit, and Draw &amp; Ride!">
+  <meta property="og:image" content="https://heorhii-portfolio.vercel.app/assets/img/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Heorhii Kutsurais, Senior Unity Developer: 6 years with Unity, 20+ games, 10+ prototypes">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
 
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Heorhii Kutsurais — Unity Developer" />
-  <meta name="twitter:description" content="Unity developer portfolio: 16 shipped projects, 10 games, 6 prototypes." />
-  <meta name="twitter:image" content="./assets/images/og-image.jpg" />
+  <link rel="icon" type="image/png" href="./assets/img/icon.png">
+  <link rel="apple-touch-icon" href="./assets/img/icon-apple.png">
 
-  <!-- Favicon (inline SVG) -->
-  <link rel="icon" type="image/svg+xml" href='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="%230b0b0c"/><circle cx="16" cy="16" r="5" fill="%23e8ff3a"/></svg>' />
+  <link rel="preload" as="image" href="./assets/img/fableborne-1.webp" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&amp;display=swap">
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Geist:wght@300;400;500;600;700&display=swap" />
-
-  <!-- Styles -->
-  <link rel="stylesheet" href="./assets/styles.css" />
+  <!-- Files in assets are cached for a year: after a change in site.css or site.js raise the number after ?v= -->
+  <link rel="stylesheet" href="./assets/site.css?v=1">
+  <script src="./assets/site.js?v=1" defer></script>
 </head>
 <body>
+<svg style="display:none">
+  <symbol id="play" viewBox="0 0 16 16"><path d="M3 1.6v12.8c0 .8.9 1.3 1.6.8l9.6-6.4c.6-.4.6-1.2 0-1.6L4.6.8C3.9.3 3 .8 3 1.6Z"/></symbol>
+</svg>
 
-<!-- ====== NAV ====== -->
-<nav class="nav" aria-label="Primary">
-  <div class="wrap nav-inner">
-    <a href="#top" class="brand" aria-label="Heorhii Kutsurais — home"><span class="brand-dot" aria-hidden="true"></span>Heorhii Kutsurais</a>
-    <div class="nav-links">
-      <a href="#featured">Featured</a>
-      <a href="#highlights">Highlights</a>
-      <a href="#games">Games</a>
-      <a href="#prototypes">Prototypes</a>
-      <a href="#contact">Contact</a>
-    </div>
-    <a href="#contact" class="nav-cta">
-      Get in touch
-      <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M1 9L9 1M9 1H3M9 1V7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
-    </a>
-  </div>
-</nav>
-
-<main id="top">
-
-<!-- ====== HERO ====== -->
-<header class="hero">
-  <div class="wrap">
-    <div class="eyebrow">Portfolio — 2026</div>
-    <div class="hero-grid">
-      <h1 class="hero-title">
-        Unity Developer<br/>
-        <em></em>
-      </h1>
-      <div class="hero-meta" aria-label="Profile summary">
-        <div class="row"><span>Role</span><strong>Unity Developer</strong></div>
-        <div class="row"><span>Focus</span><strong>Gameplay · Mobile · Prototyping</strong></div>
-        <div class="row"><span>Status</span><strong>Open to opportunities</strong></div>
-        <div class="row"><span>Location</span><strong>Remote · EU</strong></div>
-      </div>
-    </div>
-
-    <div class="hero-stats" aria-label="Career stats">
-      <div class="stat">
-        <div class="stat-num">16</div>
-        <div class="stat-label">Projects shipped</div>
-      </div>
-      <div class="stat">
-        <div class="stat-num">10</div>
-        <div class="stat-label">Games</div>
-      </div>
-      <div class="stat">
-        <div class="stat-num">6</div>
-        <div class="stat-label">Prototypes</div>
-      </div>
-      <div class="stat">
-        <div class="stat-num">5+</div>
-        <div class="stat-label">Years w/ Unity</div>
-      </div>
-    </div>
-  </div>
+<header class="bar">
+  <strong>Heorhii Kutsurais</strong>
+  <nav aria-label="Sections">
+    <a href="#games">Games</a>
+    <a href="#prototypes">Prototypes</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn" href="./Heorhii_Kutsurais_CV.pdf" download>Download CV</a>
 </header>
 
-<!-- ====== FEATURED ====== -->
-<section class="block" id="featured" aria-labelledby="featured-title">
-  <div class="wrap">
-    <div class="section-head">
-      <h2 class="section-title" id="featured-title"><span class="idx">01 —</span> Featured</h2>
-      <p class="section-sub">
-</p>
+<main>
+  <!-- First screen: a tile puts its game here, see site.js -->
+  <section class="stage" aria-label="Best games">
+    <div class="art" id="art">
+      <img class="tall" src="./assets/img/fableborne-1.webp" alt="Fableborne, a hero with a sword and a shield" style="object-position:96% 0" fetchpriority="high">
     </div>
+    <div class="info" id="info" aria-live="polite">
+      <p class="over">Heorhii Kutsurais</p>
+      <h1>Senior Unity Developer</h1>
+      <p class="lead">Hyper-casual, hybrid-casual, idle, midcore, and VR/AR projects: gameplay systems, mobile optimization, SDK integrations, analytics, monetization, and live ops. Three of the games I worked on have 1M+ downloads: Crazy Tire, Block Hit, and Draw &amp; Ride!</p>
+      <dl class="nums">
+        <div><dt>years with Unity</dt><dd>6</dd></div>
+        <div><dt>games</dt><dd>20+</dd></div>
+        <div><dt>prototypes</dt><dd>10+</dd></div>
+        <div><dt>years of mentoring</dt><dd>3</dd></div>
+      </dl>
+      <p class="cta">
+        <a class="btn" href="mailto:heorhii.kutsurais@gmail.com">Email me</a>
+        <a class="btn on" href="https://www.linkedin.com/in/heorhii-kutsurais-560786276/" target="_blank" rel="noopener">LinkedIn</a>
+      </p>
+      <p>Open to opportunities · Warsaw,&nbsp;Poland · Remote&nbsp;·&nbsp;EU</p>
+    </div>
+    <div class="rail" id="rail" role="tablist" aria-label="Pick a game">
+      <button class="tile" role="tab" aria-selected="true" tabindex="0" data-game=""><i class="hk">HK</i><span>About me</span></button>
+      <button class="tile" role="tab" aria-selected="false" tabindex="-1" data-game="fableborne"><i><img src="./assets/img/fableborne-icon.webp" alt="" decoding="async"></i><span>Fableborne</span></button>
+      <button class="tile" role="tab" aria-selected="false" tabindex="-1" data-game="crazy-tire"><i><img src="./assets/img/crazy-tire-icon.webp" alt="" decoding="async"></i><span>Crazy Tire</span></button>
+      <button class="tile" role="tab" aria-selected="false" tabindex="-1" data-game="block-hit"><i><img src="./assets/img/block-hit-icon.webp" alt="" decoding="async"></i><span>Block Hit</span></button>
+      <button class="tile" role="tab" aria-selected="false" tabindex="-1" data-game="draw-and-ride"><i><img src="./assets/img/draw-and-ride-icon.webp" alt="" decoding="async"></i><span>Draw &amp; Ride!</span></button>
+      <button class="tile" role="tab" aria-selected="false" tabindex="-1" data-game="craft-cross-stitch"><i><img src="./assets/img/craft-cross-stitch-icon.webp" alt="" decoding="async"></i><span>Craft Cross Stitch</span></button>
+      <button class="tile" role="tab" aria-selected="false" tabindex="-1" data-game="knife-n-run"><i><img src="./assets/img/knife-n-run-icon.webp" alt="" decoding="async"></i><span>Knife n Run</span></button>
+      <button class="tile" role="tab" aria-selected="false" tabindex="-1" data-game="pixel-quest"><i><img src="./assets/img/pixel-quest-icon.webp" alt="" decoding="async"></i><span>Pixel Quest</span></button>
+      <button class="tile" role="tab" aria-selected="false" tabindex="-1" data-game="idle-cash-breaker"><i><img src="./assets/img/idle-cash-breaker-icon.webp" alt="" decoding="async"></i><span>Idle Cash Breaker</span></button>
+      <button class="tile" role="tab" aria-selected="false" tabindex="-1" data-game="idle-mars"><i><img src="./assets/img/idle-mars.webp" alt="" decoding="async" style="object-position:50% 0%"></i><span>Idle Mars</span></button>
+      <button class="tile" role="tab" aria-selected="false" tabindex="-1" data-game="snake-2d"><i><img src="./assets/img/snake-2d.webp" alt="" decoding="async"></i><span>Snake 2D</span></button>
+    </div>
+  </section>
 
-    <div class="featured-row">
-      <article class="featured" data-video="7qG8P_oisHw">
-        <div class="featured-media">
-          <picture><source srcset="./assets/images/fableborne-cover.webp" type="image/webp"/><img src="./assets/images/fableborne-cover.jpg" alt="Fableborne — key art cover" loading="lazy" decoding="async"/></picture>
-          <iframe data-src="https://www.youtube.com/embed/7qG8P_oisHw?autoplay=1&rel=0&modestbranding=1&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Fableborne gameplay video"></iframe>
-          <button class="card-media-link" type="button" aria-label="Play Fableborne gameplay"></button>
-          <button class="play-btn" type="button" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M24 16L48 32L24 48Z" fill="#fff"/></svg></button>
+  <section class="band" id="games">
+    <div class="head">
+      <div>
+        <h2>Games</h2>
+        <p>18 of 20+ games, the most downloaded first</p>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Show games by type">
+        <button class="chip" aria-pressed="true" data-type="">All 18</button>
+        <button class="chip" aria-pressed="false" data-type="Action and strategy">Action and strategy 5</button>
+        <button class="chip" aria-pressed="false" data-type="Arcade and runners">Arcade and runners 5</button>
+        <button class="chip" aria-pressed="false" data-type="Idle and sim">Idle and sim 3</button>
+        <button class="chip" aria-pressed="false" data-type="Puzzle">Puzzle 5</button>
+      </div>
+    </div>
+    <div class="grid" id="grid">
+      <article class="card big" id="fableborne" data-type="Action and strategy" data-color="#1f4a63" data-art="./assets/img/fableborne-2.webp">
+        <button class="shot" style="--t:#1f4a63" data-video="7qG8P_oisHw" aria-label="Watch Fableborne 3D gameplay">
+          <img src="./assets/img/fableborne-1-s.webp" alt="Fableborne, screenshot 1" loading="lazy" decoding="async" style="object-position:50% 0">
+          <span class="lab">In development</span>
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <h3>Fableborne 3D</h3>
+        <p class="meta"><b>100K+ downloads</b> · <span>Mobile · RPG</span></p>
+        <p class="txt">An advanced RPG with a deep skill system, strong AI, and online battles. Players can build defenses around their castle for others to challenge, as well as attack enemy castles themselves. The game features 6 unique heroes and over 30 different enemies and bosses, each with 2–7 abilities.</p>
+        <p class="stores">
+          <a href="https://play.google.com/store/apps/details?id=com.PixionGames.Fableborne" target="_blank" rel="noopener">Google Play</a>
+        </p>
+      </article>
+      <article class="card big" id="crazy-tire" data-type="Arcade and runners" data-color="#0b5f94">
+        <button class="shot" style="--t:#0b5f94" data-video="UIpOPHnSbYY" aria-label="Watch Crazy Tire: Reach the Moon 3D gameplay">
+          <span class="trio">
+            <span class="phone" style="--r:0.5625;--i:0"><img src="./assets/img/crazy-tire-1-s.webp" alt="Crazy Tire, screenshot 1" loading="lazy" decoding="async"></span>
+            <span class="phone" style="--r:0.5625;--i:1"><img src="./assets/img/crazy-tire-2-s.webp" alt="Crazy Tire, screenshot 2" loading="lazy" decoding="async"></span>
+            <span class="phone" style="--r:0.5625;--i:2"><img src="./assets/img/crazy-tire-3-s.webp" alt="Crazy Tire, screenshot 3" loading="lazy" decoding="async"></span>
+            <span class="phone" style="--r:0.5625;--i:3"><img src="./assets/img/crazy-tire-4-s.webp" alt="Crazy Tire, screenshot 4" loading="lazy" decoding="async"></span>
+          </span>
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <h3>Crazy Tire: Reach the Moon 3D</h3>
+        <p class="meta"><b>1M+ downloads</b> · <span>Mobile · Arcade · Physics</span></p>
+        <p class="txt">A fun physics-based game where you launch a wheel from a slingshot and crush everything in its path.</p>
+        <p class="stores">
+          <a href="https://play.google.com/store/apps/details?id=com.ketchapp.crazytire" target="_blank" rel="noopener">Google Play</a>
+          <a href="https://apps.apple.com/ua/app/crazy-tire-reach-the-moon/id1644737533?l=uk" target="_blank" rel="noopener">App Store</a>
+        </p>
+      </article>
+      <article class="card" id="block-hit" data-type="Puzzle" data-color="#2b479c">
+        <button class="shot" style="--t:#2b479c" data-video="XAz0h5Qip2M" aria-label="Watch Block Hit — Puzzle &amp; Blocks 2D gameplay">
+          <span class="trio">
+            <span class="phone" style="--r:0.4626;--i:0"><img src="./assets/img/block-hit-1-s.webp" alt="Block Hit, screenshot 1" loading="lazy" decoding="async"></span>
+            <span class="phone" style="--r:0.4626;--i:1"><img src="./assets/img/block-hit-2-s.webp" alt="Block Hit, screenshot 2" loading="lazy" decoding="async"></span>
+            <span class="phone" style="--r:0.4626;--i:2"><img src="./assets/img/block-hit-3-s.webp" alt="Block Hit, screenshot 3" loading="lazy" decoding="async"></span>
+          </span>
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <h3>Block Hit — Puzzle &amp; Blocks 2D</h3>
+        <p class="meta"><b>1M+ downloads</b> · <span>Mobile · Puzzle</span></p>
+        <p class="txt">Classic block-fitting puzzle with daily challenges and themed boards. Polished, calm, replayable.</p>
+        <p class="stores">
+          <a href="https://apps.apple.com/us/app/block-hit-puzzle-game/id1449594408" target="_blank" rel="noopener">App Store</a>
+        </p>
+      </article>
+      <article class="card" id="draw-and-ride" data-type="Arcade and runners" data-color="#2a688c">
+        <button class="shot" style="--t:#2a688c" data-video="L8ve1L_If0o" aria-label="Watch Draw &amp; Ride! gameplay">
+          <span class="trio">
+            <span class="phone" style="--r:0.5625;--i:0"><img src="./assets/img/draw-and-ride-1-s.webp" alt="Draw &amp; Ride!, screenshot 1" loading="lazy" decoding="async"></span>
+            <span class="phone" style="--r:0.5625;--i:1"><img src="./assets/img/draw-and-ride-2-s.webp" alt="Draw &amp; Ride!, screenshot 2" loading="lazy" decoding="async"></span>
+            <span class="phone" style="--r:0.5625;--i:2"><img src="./assets/img/draw-and-ride-3-s.webp" alt="Draw &amp; Ride!, screenshot 3" loading="lazy" decoding="async"></span>
+          </span>
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <h3>Draw &amp; Ride!</h3>
+        <p class="meta"><b>1M+ downloads</b> · <span>Mobile · Racing</span></p>
+        <p class="txt">Casual racing game where you draw your own vehicle, hit play and ride what you have drawn.</p>
+        <p class="stores">
+          <a href="https://play.google.com/store/apps/details?id=com.MARSBARS.DrawandRide" target="_blank" rel="noopener">Google Play</a>
+          <a href="https://apps.apple.com/us/app/draw-ride/id6443648458" target="_blank" rel="noopener">App Store</a>
+        </p>
+      </article>
+      <article class="card" id="craft-cross-stitch" data-type="Puzzle" data-color="#0069bd">
+        <div class="shot" style="--t:#0069bd">
+          <span class="trio">
+            <span class="phone" style="--r:0.5625;--i:0"><img src="./assets/img/craft-cross-stitch-1-s.webp" alt="Craft Cross Stitch, screenshot 1" loading="lazy" decoding="async"></span>
+            <span class="phone" style="--r:0.5625;--i:1"><img src="./assets/img/craft-cross-stitch-2-s.webp" alt="Craft Cross Stitch, screenshot 2" loading="lazy" decoding="async"></span>
+            <span class="phone" style="--r:0.5625;--i:2"><img src="./assets/img/craft-cross-stitch-3-s.webp" alt="Craft Cross Stitch, screenshot 3" loading="lazy" decoding="async"></span>
+          </span>
         </div>
-        <div class="featured-body">
-          <div class="tag-row">
-            <span class="tag accent">Flagship</span>
-            <span class="tag">In development</span>
-            <span class="tag">Unity</span>
-            <span class="tag">Mobile</span>
-          </div>
-          <h3>Fableborne 3D</h3>
-          <p>An advanced RPG with a deep skill system, strong AI, and online battles. Players can build defenses around their castle for others to challenge, as well as attack enemy castles themselves. The game features 6 unique heroes and over 30 different enemies and bosses, each with 2–7 abilities.</p>
-          <div class="hl-dl"><span class="hl-dl-k">Downloads</span><span class="hl-dl-v">100K+</span></div>
-          <div class="card-links">
-            <a class="lk" href="https://play.google.com/store/apps/details?id=com.PixionGames.Fableborne" target="_blank" rel="noopener" aria-label="Fableborne on Google Play"><span class="lk-k">Google Play</span><span class="lk-v">LINK <svg viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 8L8 2M8 2H4M8 2V6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span></a>
-          </div>
+        <h3>Craft Cross Stitch: Pixel Art</h3>
+        <p class="meta"><b>100K+ downloads</b> · <span>Mobile · Puzzle</span></p>
+        <p class="txt">Relaxing cross-stitch game: fill the canvas number by number and turn the stitches into a finished pixel-art picture.</p>
+        <p class="stores">
+          <a href="https://play.google.com/store/apps/details?id=com.playcus.crossstitchcraft" target="_blank" rel="noopener">Google Play</a>
+          <a href="https://apps.apple.com/us/app/craft-cross-stitch-pixel-art/id6443615393" target="_blank" rel="noopener">App Store</a>
+        </p>
+      </article>
+      <article class="card" id="knife-n-run" data-type="Arcade and runners" data-color="#0b55bd">
+        <button class="shot" style="--t:#0b55bd" data-video="ZNCs9s66PPM" aria-label="Watch Knife n Run: Master Evolution gameplay">
+          <span class="trio">
+            <span class="phone" style="--r:0.5625;--i:0"><img src="./assets/img/knife-n-run-1-s.webp" alt="Knife n Run, screenshot 1" loading="lazy" decoding="async"></span>
+            <span class="phone" style="--r:0.5625;--i:1"><img src="./assets/img/knife-n-run-2-s.webp" alt="Knife n Run, screenshot 2" loading="lazy" decoding="async"></span>
+            <span class="phone" style="--r:0.5625;--i:2"><img src="./assets/img/knife-n-run-3-s.webp" alt="Knife n Run, screenshot 3" loading="lazy" decoding="async"></span>
+          </span>
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <h3>Knife n Run: Master Evolution</h3>
+        <p class="meta"><b>50K+ downloads</b> · <span>Mobile · Runner · Hyper-casual</span></p>
+        <p class="txt">Runner where you throw knives at obstacles and pass evolution gates that turn a primitive blade into a sci-fi weapon, with upgrades between levels.</p>
+        <p class="stores">
+          <a href="https://play.google.com/store/apps/details?id=com.sixtysevenbits.knifenrun" target="_blank" rel="noopener">Google Play</a>
+          <a href="https://apps.apple.com/us/app/knife-n-run-master-evolution/id6464329376" target="_blank" rel="noopener">App Store</a>
+        </p>
+      </article>
+      <article class="card" id="pixel-quest" data-type="Puzzle" data-color="#b0382d">
+        <button class="shot" style="--t:#b0382d" data-video="FJ6DbzCeuvk" aria-label="Watch Pixel Quest: Nonogram Puzzle 2D gameplay">
+          <span class="trio">
+            <span class="phone" style="--r:0.5625;--i:0"><img src="./assets/img/pixel-quest-1-s.webp" alt="Pixel Quest, screenshot 1" loading="lazy" decoding="async"></span>
+            <span class="phone" style="--r:0.5625;--i:1"><img src="./assets/img/pixel-quest-2-s.webp" alt="Pixel Quest, screenshot 2" loading="lazy" decoding="async"></span>
+            <span class="phone" style="--r:0.5625;--i:2"><img src="./assets/img/pixel-quest-3-s.webp" alt="Pixel Quest, screenshot 3" loading="lazy" decoding="async"></span>
+          </span>
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <h3>Pixel Quest: Nonogram Puzzle 2D</h3>
+        <p class="meta"><b>10K+ downloads</b> · <span>Mobile · Puzzle</span></p>
+        <p class="txt">Pixel-art nonogram puzzler. Solve grids to reveal hidden art.</p>
+        <p class="stores">
+          <a href="https://apps.apple.com/pl/app/pixel-quest-nonogram-puzzle/id6461420147?l=pl" target="_blank" rel="noopener">App Store</a>
+        </p>
+      </article>
+      <article class="card" id="idle-cash-breaker" data-type="Idle and sim" data-color="#1b663a">
+        <button class="shot" style="--t:#1b663a" data-video="nkCaA6h1oCo" aria-label="Watch Idle Cash Breaker 3D gameplay">
+          <span class="trio">
+            <span class="phone" style="--r:0.5625;--i:0"><img src="./assets/img/idle-cash-breaker-1-s.webp" alt="Idle Cash Breaker, screenshot 1" loading="lazy" decoding="async"></span>
+            <span class="phone" style="--r:0.5625;--i:1"><img src="./assets/img/idle-cash-breaker-2-s.webp" alt="Idle Cash Breaker, screenshot 2" loading="lazy" decoding="async"></span>
+            <span class="phone" style="--r:0.5625;--i:2"><img src="./assets/img/idle-cash-breaker-3-s.webp" alt="Idle Cash Breaker, screenshot 3" loading="lazy" decoding="async"></span>
+          </span>
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <h3>Idle Cash Breaker 3D</h3>
+        <p class="meta"><b>10K+ downloads</b> · <span>Mobile · Idle</span></p>
+        <p class="txt">Idle progression game built around tap-to-break loops, upgrades and offline earnings.</p>
+        <p class="stores">
+          <a href="https://apps.apple.com/pl/app/idle-cash-breaker/id6462849055" target="_blank" rel="noopener">App Store</a>
+        </p>
+      </article>
+      <article class="card" id="idle-mars" data-type="Idle and sim" data-color="#a3431f">
+        <button class="shot" style="--t:#a3431f" data-video="xMMSBHL6zt8" aria-label="Watch Idle Mars 3D gameplay">
+          <span class="phone"><img src="./assets/img/idle-mars.webp" alt="" loading="lazy" decoding="async" style="object-position:50% 0%"></span>
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <h3>Idle Mars 3D</h3>
+        <p class="meta"><b>1K+ downloads</b> · <span>Sim · Tycoon · Mobile · Idle Arcade · Strategy</span></p>
+        <p class="txt">Space-colony management sim — oxygen, sleep, food loops, progression trees and isometric building.</p>
+      </article>
+      <article class="card" id="wheel-smash" data-type="Arcade and runners" data-color="#4b671f">
+        <button class="shot" style="--t:#4b671f" data-video="LwkcaLFJxs0" aria-label="Watch Wheel Smash 3D gameplay">
+          <img src="./assets/img/wheel-smash.webp" alt="" loading="lazy" decoding="async" style="object-position:60% 50%">
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <h3>Wheel Smash 3D</h3>
+        <p class="meta"><b>100+ downloads</b> · <span>Mobile · Hyper-casual · Physics</span></p>
+        <p class="txt">Massive monster-truck wheel smashing through stylized streets — physics-driven destruction, satisfying impacts and clean session loops.</p>
+        <p class="stores">
+          <a href="https://play.google.com/store/apps/details?id=com.mpvxj.wheel.smash" target="_blank" rel="noopener">Google Play</a>
+        </p>
+      </article>
+      <article class="card" id="snake-2d" data-type="Arcade and runners" data-color="#99306f">
+        <button class="shot" style="--t:#99306f" data-video="saBKBVgFxjY" aria-label="Watch Snake 2D, remake of Snake vs Block gameplay">
+          <span class="phone"><img src="./assets/img/snake-2d.webp" alt="" loading="lazy" decoding="async"></span>
+          <span class="lab">Remake</span>
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <h3>Snake 2D, remake of Snake vs Block</h3>
+        <p class="meta"><span>Mobile · Arcade</span></p>
+        <p class="txt">Lane-based arcade: grow the snake, break blocks, dodge walls. Clean scoring loop and juice-heavy feedback.</p>
+        <p class="stores">
+          <a href="https://play.google.com/store/apps/details?id=com.bentostudio.ballsvsblocks" target="_blank" rel="noopener">Original game · Google Play</a>
+          <a href="https://apps.apple.com/us/app/snake-vs-block/id1233739175" target="_blank" rel="noopener">Original game · App Store</a>
+        </p>
+      </article>
+      <article class="card" id="balance-3d" data-type="Action and strategy" data-color="#46617b">
+        <button class="shot" style="--t:#46617b" data-video="7D6Pda8831w" aria-label="Watch Balance 3D - Remake gameplay">
+          <img src="./assets/img/balance-3d.webp" alt="" loading="lazy" decoding="async">
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <h3>Balance 3D - Remake</h3>
+        <p class="meta"><span>Arcade · Air Combat · PC</span></p>
+        <p class="txt">A remake of the legendary game Balance 3D, which I used to play a lot as a child. This was my first game created in Unity.</p>
+      </article>
+      <article class="card" id="blow-enemies" data-type="Action and strategy" data-color="#a84d00">
+        <button class="shot" style="--t:#a84d00" data-video="M4Nx-OdzxZs" aria-label="Watch Blow Enemies 3D gameplay">
+          <span class="phone"><img src="./assets/img/blow-enemies.webp" alt="" loading="lazy" decoding="async" style="object-position:50% 75%"></span>
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <h3>Blow Enemies 3D</h3>
+        <p class="meta"><span>Mobile · FPS</span></p>
+        <p class="txt">A comedic action platformer where your weapon inflates enemies’ limbs and various objects. Blast your way through each platform, pop your enemies, and reach the finish line.</p>
+      </article>
+      <article class="card" id="find-pair" data-type="Puzzle" data-color="#b23268">
+        <button class="shot" style="--t:#b23268" data-video="A4Ur4_JWY4U" aria-label="Watch Find Pair 3D gameplay">
+          <span class="phone"><img src="./assets/img/find-pair.webp" alt="" loading="lazy" decoding="async" style="object-position:50% 30%"></span>
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <h3>Find Pair 3D</h3>
+        <p class="meta"><span>Mobile · Puzzle · Physics</span></p>
+        <p class="txt">A comedic matchmaking game where you help each character find a partner based on their preferences. The matches can be highly unpredictable, and the goal is to drag both people into bed to complete each pairing.</p>
+      </article>
+      <article class="card" id="heroes-collect" data-type="Action and strategy" data-color="#87551a">
+        <button class="shot" style="--t:#87551a" data-video="5jH3wxJA2N4" aria-label="Watch Heroes Collect 3D gameplay">
+          <span class="phone"><img src="./assets/img/heroes-collect.webp" alt="" loading="lazy" decoding="async" style="object-position:50% 20%"></span>
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <h3>Heroes Collect 3D</h3>
+        <p class="meta"><span>Mobile · Strategy</span></p>
+        <p class="txt">Grid-based army builder with escalating duels. Unit composition, multipliers and risk/reward on every board.</p>
+      </article>
+      <article class="card" id="one-man-war" data-type="Action and strategy" data-color="#3d5a50">
+        <button class="shot" style="--t:#3d5a50" data-video="iDTOBOaAmJo" aria-label="Watch One man war 2D gameplay">
+          <img src="./assets/img/one-man-war.webp" alt="" loading="lazy" decoding="async" style="object-position:20% 50%">
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <h3>One man war 2D</h3>
+        <p class="meta"><span>PC · Platformer Shooter</span></p>
+        <p class="txt">2D pixel-art platform shooter with a shop and progression. Focus on punchy gunplay, lightweight AI and readable combat.</p>
+      </article>
+      <article class="card" id="blast-fusion" data-type="Puzzle" data-color="#0c2388">
+        <button class="shot" style="--t:#0c2388" data-video="_yXSk80xyBI" aria-label="Watch Blast Fusion Puzzle 2D gameplay">
+          <span class="trio">
+            <span class="phone" style="--r:0.4626;--i:0"><img src="./assets/img/blast-fusion-1-s.webp" alt="Blast Fusion, screenshot 1" loading="lazy" decoding="async"></span>
+            <span class="phone" style="--r:0.4626;--i:1"><img src="./assets/img/blast-fusion-2-s.webp" alt="Blast Fusion, screenshot 2" loading="lazy" decoding="async"></span>
+            <span class="phone" style="--r:0.4626;--i:2"><img src="./assets/img/blast-fusion-3-s.webp" alt="Blast Fusion, screenshot 3" loading="lazy" decoding="async"></span>
+          </span>
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <h3>Blast Fusion Puzzle 2D</h3>
+        <p class="meta"><span>Mobile · Puzzle</span></p>
+        <p class="txt">Match-and-fuse puzzle with a satisfying explosion loop. Released on iOS and Android.</p>
+        <p class="stores">
+          <a href="https://apps.apple.com/pl/app/blast-fusion-puzzle/id6743429912" target="_blank" rel="noopener">App Store</a>
+        </p>
+      </article>
+      <article class="card" id="money-giant" data-type="Idle and sim" data-color="#27427f">
+        <button class="shot" style="--t:#27427f" data-video="8-KpvAxtTBo" aria-label="Watch Money Giant: Rise to Riches gameplay">
+          <span class="trio">
+            <span class="phone" style="--r:0.5625;--i:0"><img src="./assets/img/money-giant-1-s.webp" alt="Money Giant, screenshot 1" loading="lazy" decoding="async"></span>
+            <span class="phone" style="--r:0.5625;--i:1"><img src="./assets/img/money-giant-2-s.webp" alt="Money Giant, screenshot 2" loading="lazy" decoding="async"></span>
+            <span class="phone" style="--r:0.5625;--i:2"><img src="./assets/img/money-giant-3-s.webp" alt="Money Giant, screenshot 3" loading="lazy" decoding="async"></span>
+          </span>
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <h3>Money Giant: Rise to Riches</h3>
+        <p class="meta"><span>Mobile · Life Sim · Simulation</span></p>
+        <p class="txt">Life simulator about climbing from the bottom to the top: change professions, study, earn money and buy cars and apartments.</p>
+        <p class="stores">
+          <a href="https://apps.apple.com/us/app/money-giant-rise-to-riches/id6446936904" target="_blank" rel="noopener">App Store</a>
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section class="band" id="prototypes">
+    <div class="head">
+      <div>
+        <h2>Prototypes and test tasks</h2>
+        <p>6 of 10+ prototypes</p>
+      </div>
+    </div>
+    <div class="protos">
+      <article class="proto">
+        <button class="shot" style="--t:#24262a" data-video="WFvpQd8j0Mw" aria-label="Watch UI Lives 2D gameplay">
+          <img src="./assets/img/ui-lives-2d.webp" alt="" loading="lazy" decoding="async">
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <div>
+          <h3>UI Lives 2D</h3>
+          <p class="meta">UI · Meta-systems</p>
+          <p class="txt">Lives, refill timers and soft-currency wrapper. Drop-in module for casual mobile titles.</p>
         </div>
       </article>
-
-      <article class="featured" data-video="saBKBVgFxjY">
-        <div class="featured-media">
-          <picture><source srcset="./assets/images/snake-vs-block-cover.webp" type="image/webp"/><img src="./assets/images/snake-vs-block-cover.png" class="cover-portrait" alt="Snake vs Block gameplay preview" loading="lazy" decoding="async"/></picture>
-          <iframe data-src="https://www.youtube.com/embed/saBKBVgFxjY?autoplay=1&rel=0&modestbranding=1&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Snake vs Block gameplay video"></iframe>
-          <button class="card-media-link" type="button" aria-label="Play Snake vs Block gameplay"></button>
-          <button class="play-btn" type="button" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M24 16L48 32L24 48Z" fill="#fff"/></svg></button>
+      <article class="proto">
+        <button class="shot" style="--t:#24262a" data-video="ibijh7yGVOw" aria-label="Watch Block Breaker 3D gameplay">
+          <img src="./assets/img/block-breaker-3d.webp" alt="" loading="lazy" decoding="async">
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <div>
+          <h3>Block Breaker 3D</h3>
+          <p class="meta">Physics · R&amp;D</p>
+          <p class="txt">Top-down ball-and-paddle prototype exploring physics</p>
         </div>
-        <div class="featured-body">
-          <div class="tag-row">
-            <span class="tag accent">Personal pick</span>
-            <span class="tag">Released</span>
-            <span class="tag">Mobile</span>
-            <span class="tag">Arcade</span>
-          </div>
-          <h3>Snake vs Block 2D</h3>
-          <p>Lane-based arcade: grow the snake, break blocks, dodge walls. Clean scoring loop and juice-heavy feedback.</p>
-          <div class="hl-dl"><span class="hl-dl-k">Downloads</span><span class="hl-dl-v">50M+</span></div>
-          <div class="card-links">
-            <a class="lk" href="https://play.google.com/store/apps/details?id=com.bentostudio.ballsvsblocks" target="_blank" rel="noopener" aria-label="Snake vs Block on Google Play"><span class="lk-k">Google Play</span><span class="lk-v">LINK <svg viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 8L8 2M8 2H4M8 2V6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span></a>
-            <a class="lk" href="https://apps.apple.com/us/app/snake-vs-block/id1233739175" target="_blank" rel="noopener" aria-label="Snake vs Block on the App Store"><span class="lk-k">App Store</span><span class="lk-v">LINK <svg viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 8L8 2M8 2H4M8 2V6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span></a>
-          </div>
+      </article>
+      <article class="proto">
+        <button class="shot" style="--t:#24262a" data-video="6IfwUzxgDRU" aria-label="Watch Fight IO 3D gameplay">
+          <img src="./assets/img/fight-io-3d.webp" alt="" loading="lazy" decoding="async">
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <div>
+          <h3>Fight IO 3D</h3>
+          <p class="meta">Combat · Systems · Skills</p>
+          <p class="txt">Modular weapon system prototype — damage, spread, multi-shot, reload and debug readout. Designer-driven via ScriptableObjects.</p>
+        </div>
+      </article>
+      <article class="proto">
+        <button class="shot" style="--t:#24262a" data-video="_9uXckF7bhU" aria-label="Watch Children Word Game 2D gameplay">
+          <img src="./assets/img/children-word-game-2d.webp" alt="" loading="lazy" decoding="async">
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <div>
+          <h3>Children Word Game 2D</h3>
+          <p class="meta">Casual · Puzzle · Children · Mobile</p>
+          <p class="txt">A simple children’s game focused on finding the correct letter. Designed with charming animations and polished visual effects.</p>
+        </div>
+      </article>
+      <article class="proto">
+        <button class="shot" style="--t:#24262a" data-video="5VdhlZ7E--Y" aria-label="Watch Fight IO 3D gameplay">
+          <img src="./assets/img/fight-io-3d-2.webp" alt="" loading="lazy" decoding="async">
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <div>
+          <h3>Fight IO 3D</h3>
+          <p class="meta">Hyper-casual</p>
+          <p class="txt">A team-based competitive game where two sides race to collect items, grow in size, and increase their strength. At the end of the match, both teams face off in a final battle to determine the winner.</p>
+        </div>
+      </article>
+      <article class="proto">
+        <button class="shot" style="--t:#24262a" data-video="USpBJWYHiSE" aria-label="Watch Squid Game 3D gameplay">
+          <img src="./assets/img/squid-game-3d.webp" alt="" loading="lazy" decoding="async">
+          <span class="go"><svg aria-hidden="true"><use href="#play"></use></svg></span>
+        </button>
+        <div>
+          <h3>Squid Game 3D</h3>
+          <p class="meta">Mobile · Runner</p>
+          <p class="txt">A simple stylized runner inspired by a popular survival-game series. Players move along a road toward the finish line, avoiding obstacles and challenges that reference the show’s iconic trials.</p>
         </div>
       </article>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ====== HIGHLIGHTS ====== -->
-<section class="block" id="highlights" aria-labelledby="highlights-title">
-  <div class="wrap">
-    <div class="section-head">
-      <h2 class="section-title" id="highlights-title"><span class="idx">02 —</span> Highlights</h2>
-      <p class="section-sub">
-</p>
+  <section class="exp" id="experience">
+    <h2>Experience</h2>
+    <div class="jobs">
+      <article class="job" style="--m:100%">
+        <p class="when">July 2025 – June 2026</p>
+        <h3>Pixion Games</h3>
+        <p class="role">Senior Unity Developer</p>
+        <p class="at">Warsaw, Poland (Remote London)</p>
+        <ul>
+          <li>Developed 15+ units, 3 bosses, combat mechanics, and ability systems for <a class="lnk" href="#fableborne">Fableborne</a>, a mobile action RPG with base-building and asynchronous PvP raids.</li>
+          <li>Migrated legacy ability creation workflows to a new modular, data-driven ability framework.</li>
+          <li>Wrote unit tests and async code with UniTask, and mentored developers.</li>
+        </ul>
+      </article>
+      <article class="job" style="--m:76%">
+        <p class="when">May 2024 – Apr 2025</p>
+        <h3>Poomb Creatures</h3>
+        <p class="role">Senior Unity Developer</p>
+        <p class="at">Kyiv, Ukraine</p>
+        <ul>
+          <li>Led full-cycle development of a crypto-based Unity clicker game with mini-games, passive income, and progression hubs.</li>
+          <li>Built scalable architecture using ScriptableObjects, Zenject, UniTask, Firebase, and event-based communication.</li>
+          <li>Managed and mentored a 4-person team: code reviews, Jira tasks, and feature validation.</li>
+        </ul>
+      </article>
+      <article class="job" style="--m:54%">
+        <p class="when">July 2022 – Mar 2024</p>
+        <h3>Logics 7</h3>
+        <p class="role">Middle Unity Developer</p>
+        <p class="at">Kyiv, Ukraine</p>
+        <ul>
+          <li>Worked on VR/AR military simulators and mobile hyper-casual games: gameplay, UI, SDKs, analytics, monetization, and builds.</li>
+          <li>Developed 7 casual, hybrid-casual, puzzle, and idle games, including <a class="lnk" href="#pixel-quest">Pixel Quest</a> and <a class="lnk" href="#knife-n-run">Knife n Run</a>.</li>
+          <li>Developed the core mechanic, card systems, and algorithms for updates to Solitaire Country Days, a live mobile card game.</li>
+        </ul>
+      </article>
+      <article class="job" style="--m:34%">
+        <p class="when">June 2021 – May 2022</p>
+        <h3>24Play</h3>
+        <p class="role">Unity Developer</p>
+        <p class="at">Kyiv, Ukraine</p>
+        <ul>
+          <li>Developed 9+ hyper-casual and casual games and 10+ prototypes end-to-end, including <a class="lnk" href="#crazy-tire">Crazy Tire</a> (1M+ installs, published by Ketchapp).</li>
+          <li>Owned 6 released titles, covering gameplay, architecture, UI, monetization, analytics, optimization, and release preparation.</li>
+          <li>Led projects from idea and prototype to vertical slice, production, soft launch, and release within 3–6 month cycles.</li>
+        </ul>
+      </article>
     </div>
-    <div class="highlights-grid" id="highlights-grid"></div>
-  </div>
-</section>
+  </section>
 
-<!-- ====== GAMES ====== -->
-<section class="block" id="games" aria-labelledby="games-title">
-  <div class="wrap">
-    <div class="section-head">
-      <h2 class="section-title" id="games-title"><span class="idx">03 —</span> Games</h2>
-      <p class="section-sub">
-</p>
+  <section class="band" id="skills">
+    <div class="head">
+      <h2>Skills</h2>
     </div>
-    <div class="grid" id="games-grid"></div>
-  </div>
-</section>
-
-<!-- ====== PROTOTYPES ====== -->
-<section class="block" id="prototypes" aria-labelledby="prototypes-title">
-  <div class="wrap">
-    <div class="section-head">
-      <h2 class="section-title" id="prototypes-title"><span class="idx">04 —</span> Prototypes &amp; Test tasks</h2>
-      <p class="section-sub">
-</p>
+    <div class="skills">
+      <div>
+        <h3>Engine &amp; Tools</h3>
+        <p>Unity 2D/3D, URP, Addressables, Profiler, DOTween, Cinemachine, Timeline, Git</p>
+      </div>
+      <div>
+        <h3>Architecture</h3>
+        <p>C#, UniTask, ScriptableObjects, Clean Architecture, Event Systems, State Machines, Zenject, unit tests, custom tools</p>
+      </div>
+      <div>
+        <h3>Backend &amp; Multiplayer</h3>
+        <p>Firebase, Firebase Cloud Functions (TypeScript), FishNet, REST API, Google Auth</p>
+      </div>
+      <div>
+        <h3>Ads, Analytics &amp; Live Ops</h3>
+        <p>Unity Ads, AdMob, AppLovin, IronSource, GameAnalytics, AppsFlyer, Firebase, IAP</p>
+      </div>
+      <div>
+        <h3>Platforms &amp; DevOps</h3>
+        <p>Android, iOS, WebGL, Oculus SDK, ARKit, Unity Cloud Build</p>
+      </div>
+      <div>
+        <h3>AI Tools</h3>
+        <p>Claude Code, Unity MCP, Meshy</p>
+      </div>
     </div>
-    <div class="grid protos" id="protos-grid"></div>
-  </div>
-</section>
+  </section>
 
-<!-- ====== CONTACT ====== -->
-<section class="block contact" id="contact" aria-labelledby="contact-title">
-  <div class="wrap">
-    <div class="eyebrow" style="justify-content:center;display:flex;margin-bottom:24px">Let's work together</div>
-    <h2 id="contact-title">Say <em>hello</em>.</h2>
-    <div class="contact-links">
-      <a href="mailto:heorhii.kutsurais@gmail.com" class="primary" aria-label="Email Heorhii">
-        <svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 3L7 8L13 3M1 3H13V11H1V3Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
-        heorhii.kutsurais@gmail.com
-      </a>
-      <a href="https://www.linkedin.com/in/heorhii-kutsurais-560786276/" target="_blank" rel="noopener" aria-label="Heorhii on LinkedIn">
-        <svg viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path d="M3 5.5H1V13H3V5.5ZM2 4C2.7 4 3.2 3.5 3.2 2.8C3.2 2.1 2.7 1.6 2 1.6C1.3 1.6 0.8 2.1 0.8 2.8C0.8 3.5 1.3 4 2 4ZM13 13H11V9C11 8 10.5 7.5 9.7 7.5C8.9 7.5 8.5 8.1 8.5 9V13H6.5V5.5H8.4V6.5C8.7 5.9 9.5 5.3 10.5 5.3C12 5.3 13 6.3 13 8.3V13Z"/></svg>
-        LinkedIn
-      </a>
-      <a href="#" id="cv-link" aria-disabled="true" style="opacity:0.5;cursor:not-allowed" aria-label="CV — coming soon">
-        <svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M7 1V10M7 10L3 6M7 10L11 6M1 13H13" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        CV — soon
-      </a>
+  <section class="band two">
+    <div>
+      <h2>Education</h2>
+      <ul class="edu">
+        <li>
+          <b>Igor Sikorsky Kyiv Polytechnic Institute</b>
+          <span>Bachelor’s Degree in Computer Science</span>
+          <span>2018 – 2022</span>
+        </li>
+        <li>
+          <b>Unity game development program</b>
+          <span>3 games and 5+ prototypes, one game published on Google Play</span>
+          <span>Jan 2021 – June 2021</span>
+        </li>
+      </ul>
     </div>
-  </div>
-</section>
-
+    <div>
+      <h2>Languages</h2>
+      <ul class="lang">
+        <li><b>English</b><span>B2–C1</span></li>
+        <li><b>Polish</b><span>A2–B1</span></li>
+        <li><b>Ukrainian</b><span>Native</span></li>
+        <li><b>Russian</b><span>Native</span></li>
+      </ul>
+    </div>
+  </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 Heorhii Kutsurais</span>
-    <span>Built with Unity love</span>
-  </div>
+<footer class="end" id="contact">
+  <h2>Contact</h2>
+  <a class="mail" href="mailto:heorhii.kutsurais@gmail.com">heorhii.kutsurais@gmail.com</a>
+  <p class="cta">
+    <a class="btn" href="./Heorhii_Kutsurais_CV.pdf" download>Download CV</a>
+    <a class="btn on" href="https://www.linkedin.com/in/heorhii-kutsurais-560786276/" target="_blank" rel="noopener">LinkedIn</a>
+  </p>
+  <p class="foot"><span>Open to opportunities · Warsaw,&nbsp;Poland · Remote&nbsp;·&nbsp;EU</span><span>© 2026 Heorhii Kutsurais</span></p>
 </footer>
 
-<script src="./assets/script.js" defer></script>
+<dialog id="dialog" aria-labelledby="dialog-title">
+  <div>
+    <span id="dialog-title"></span>
+    <button class="btn on" id="dialog-close">Close</button>
+  </div>
+  <iframe id="player" title="Gameplay video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+</dialog>
 </body>
 </html>
-
-<style id="__om-edit-overrides">
-#highlights-grid >[data-video="UIpOPHnSbYY"] .play-btn >svg { width: 48px !important }
-#highlights-grid >[data-video="UIpOPHnSbYY"] .play-btn >svg { width: 96px !important }
-#highlights-grid >[data-video="UIpOPHnSbYY"] .play-btn >svg { width: 180px !important }
-#highlights-grid >[data-video="UIpOPHnSbYY"] .play-btn >svg { width: 86px !important }
-#highlights-grid >[data-video="UIpOPHnSbYY"] .play-btn >svg { height: 86px !important }
-#highlights-grid >[data-video="FJ6DbzCeuvk"] [viewBox="0 0 24 24"] { width: 64px !important }
-</style>
